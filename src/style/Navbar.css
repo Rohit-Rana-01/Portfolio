@@ -1,0 +1,27 @@
+.navbody{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:2vh 5vw;
+  background:#0d3121;
+}
+
+.logo a{
+  color:#dcf9ec;
+  font-size:25px;
+  font-weight:800;
+  text-decoration:none;
+  cursor:default;
+  
+}
+
+.links{ display:flex;
+  gap:6vw;
+}
+.links a{
+  color:#daffee;
+  text-decoration:none;
+}
+.links a:hover{
+  color:#e84823;
+}
